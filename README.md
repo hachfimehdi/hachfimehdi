@@ -1,16 +1,42 @@
-## Hi there 👋
+# Mehdi Hachfi
 
-<!--
-**hachfimehdi/hachfimehdi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Financial Engineering Graduate
 
-Here are some ideas to get you started:
+## Areas of Interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Quantitative Finance
+- Risk Management
+- Financial Markets
+- Financial Modeling
+- Time Series Analysis
+
+## Skills
+
+### Finance
+- Quantitative Finance
+- Risk Management
+- Portfolio Management
+- Asset Pricing
+- Financial Markets
+- Derivatives
+- Financial Modeling
+
+### Data & Analytics
+- Statistical Analysis
+- Time Series Analysis
+- Econometrics
+- Data Visualization
+
+### Programming
+- Python
+- R
+- SQL
+- VBA
+- PowerBI
+- Git & GitHub
+
+### Machine Learning
+- Regression Models
+- Random Forest
+- Neural Network
+- Predictive Modeling
