@@ -24,6 +24,7 @@ Financial Engineering Graduate
 ### Data & Analytics
 - Statistical Analysis
 - Time Series Analysis
+- Data analyst
 - Econometrics
 - Data Visualization
 
